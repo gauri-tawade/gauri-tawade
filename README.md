@@ -1,3 +1,4 @@
+
 <!-- ================= TOP BANNER ================= -->
 
 <p align="center">
@@ -8,16 +9,16 @@
 
 <table width="100%">
 <tr>
-
 <td width="55%" valign="top">
 
 ## About Me
 
-I am a Fresher Full Stack Developer with an MCA (2026) from the School of Computer Science, KBC North Maharashtra University, Jalgaon, and a BCA (2021–2024) from Systel IMR, Dhule.
+I am a Fresher Full Stack Developer with a BCA (2021–2024) from Systel IMR, Dhule.
 
 - Strong foundation in database design and development
 - Interested in backend and full stack development
 - Experience building web applications and REST APIs
+- CGPA: 8.79
 - Available to join immediately
 - Based in Pune, Maharashtra
 
@@ -72,19 +73,18 @@ Abuzz WebTech Pvt. Ltd.
 - Git & GitHub
 
 </td>
-
 </tr>
 </table>
 
 ---
 
----
----
+<!-- ================= FEATURED PROJECTS ================= -->
 
 ## Featured Projects
 
 <table width="100%">
 <tr>
+
 <td width="33%" valign="top">
 
 ### 01. Bus Management System
@@ -131,51 +131,52 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 [View Project →](YOUR_JOB_PORTAL_LINK)
 
 </td>
+
 </tr>
 </table>
 
----
 ---
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## GitHub Statistics
 
-## GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true" width="49%" alt="Most Used Languages" />
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=gauri-tawade&theme=midnight-purple&hide_border=true"
-    width="65%"
-    alt="GitHub Streak"
-  />
+  <img src="https://streak-stats.demolab.com?user=gauri-tawade&theme=midnight-purple&hide_border=true" width="65%" alt="GitHub Streak"/>
 </p>
 
 ---
 
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+
 ## Contribution Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=gauri-tawade&bg_color=090014&color=C084FC&line=9D4EDD&point=FFFFFF&area=true&hide_border=true"
-    width="100%"
-    alt="Contribution Activity"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gauri-tawade&bg_color=090014&color=C084FC&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
 </p>
+
+---
 
 <!-- ================= CONTACT ================= -->
 
-## Contact
-
-**Location:** Pune, Maharashtra, India
+## Connect With Me
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/9D4EDD/gauri-tawade" width="100%" alt="Contribution Graph" />
+  <a href="https://www.linkedin.com/in/gauri-tawade/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/gauri-tawade">
+    <img src="https://img.shields.io/badge/GitHub-Follow-4B0082?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Location:</b> Pune, Maharashtra, India
 </p>
 
 ---
