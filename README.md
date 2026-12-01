@@ -2,7 +2,7 @@
 <!-- ================= TOP BANNER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:9D4EDD&height=220&section=header&text=Gauri%20Tawade&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer&descSize=20&descAlignY=75" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:9D4EDD&height=230&section=header&text=Gauri%20Tawade&fontSize=65&fontColor=ffffff&fontAlignY=38&fontFamily=Pacifico&animation=fadeIn&desc=Full%20Stack%20Developer&descSize=20&descAlignY=65" width="100%"/>
 </p>
 
 <!-- ================= ABOUT + EXPERIENCE + SKILLS ================= -->
