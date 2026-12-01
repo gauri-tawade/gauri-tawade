@@ -141,19 +141,11 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 
 ## GitHub Statistics
 
+## GitHub Statistics
+
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true"
-    width="49%"
-    height="200"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true"
-    width="49%"
-    height="200"
-    alt="Most Used Languages"
-  />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true" width="49%" alt="Most Used Languages" />
 </p>
 
 <p align="center">
@@ -183,12 +175,7 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 **Location:** Pune, Maharashtra, India
 
 <p align="center">
-  <a href="https://github.com/gauri-tawade">
-    <img src="https://img.shields.io/badge/GitHub-Profile-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/gauri-tawade">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <img src="https://ghchart.rshah.org/9D4EDD/gauri-tawade" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
