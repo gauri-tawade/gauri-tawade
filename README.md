@@ -9,6 +9,7 @@
 
 <table width="100%">
 <tr>
+
 <td width="55%" valign="top">
 
 ## About Me
@@ -142,8 +143,9 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 ## GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true" alt="Most Used Languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=gauri-tawade&show_icons=true&theme=midnight-purple&hide_border=true" alt="GitHub Stats"/>
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gauri-tawade&layout=compact&theme=midnight-purple&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
@@ -157,7 +159,7 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gauri-tawade&bg_color=090014&color=C084FC&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+  <img src="https://ghchart.rshah.org/9D4EDD/gauri-tawade" width="100%" alt="GitHub Contribution Activity"/>
 </p>
 
 ---
@@ -167,22 +169,25 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
 ## Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gauri-tawade/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/gauri-tawade">
-    <img src="https://img.shields.io/badge/GitHub-Follow-4B0082?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+
+<a href="https://www.linkedin.com/in/gauri-tawade/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/gauri-tawade">
+<img src="https://img.shields.io/badge/GitHub-Follow-4B0082?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </p>
 
 <p align="center">
-  <b>Location:</b> Pune, Maharashtra, India
+<b>Location:</b> Pune, Maharashtra, India
 </p>
 
 ---
 
 <h3 align="center">
-  Building Skills. Creating Solutions. Growing Every Day.
+Building Skills. Creating Solutions. Growing Every Day.
 </h3>
 
 <!-- ================= FOOTER ================= -->
