@@ -176,8 +176,6 @@ A job portal developed during internship with AngularJS, REST APIs and a normali
   />
 </p>
 
----
-
 <!-- ================= CONTACT ================= -->
 
 ## Contact
